@@ -8,9 +8,9 @@ One short ETH forecast for tomorrow (Dec 6, 2026), written by `main.py`
 to `/output/entry.txt`: a price call, the thesis behind it, and the
 level at which the idea is wrong.
 
-> ETH tomorrow: $1,380. Call: bounce, not breakdown. As of Dec 5, 16:25 UTC ETH is $1,293 after a record $3.76B liquidation cascade flushed it to $1,243, its lowest since Jan 2023. That flush was forced selling, not fresh conviction: leveraged longs are already wiped out, so the marginal seller is gone, while spot buyers defended the $1,243-$1,300 zone. With shorts crowded after a 17% down day, short-covering plus dip-buying lifts ETH toward $1,380. Wrong if: ETH closes below $1,243 - that breaks the Jan-2023 low and opens a fresh leg down.
+> ETH tomorrow (Dec 6): $1,380. Call: bounce, not breakdown. As of Dec 5, 16:25 UTC ETH is $1,293 after a record $3.76B liquidation cascade flushed it to $1,243, its lowest since Jan 2023. That flush was forced selling, not fresh conviction: leveraged longs are already wiped out, so the marginal seller is gone, while spot buyers defended the $1,243-$1,300 zone. With shorts crowded after a 17% down day, short-covering plus dip-buying lifts ETH toward $1,380. Wrong if: ETH closes below $1,243 - that breaks the Jan-2023 low and opens a fresh leg down.
 
-544 characters — inside the kit gate of 1 to 600 characters. The call
+552 characters — inside the kit gate of 1 to 600 characters. The call
 is based on the ETH price checked Dec 5, 2026, 16:25 UTC: $1,292.61
 (Binance ETH/USDT). Dec 4 closed at $1,414.43 after the record $3.76B
 liquidation cascade; Dec 5 traded down to $1,243.20, the lowest since

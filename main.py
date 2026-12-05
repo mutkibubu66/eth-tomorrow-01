@@ -20,7 +20,7 @@ invalidation level.
 import os
 
 ENTRY = (
-    "ETH tomorrow: $1,380. Call: bounce, not breakdown. As of Dec 5, "
+    "ETH tomorrow (Dec 6): $1,380. Call: bounce, not breakdown. As of Dec 5, "
     "16:25 UTC ETH is $1,293 after a record $3.76B liquidation cascade "
     "flushed it to $1,243, its lowest since Jan 2023. That flush was "
     "forced selling, not fresh conviction: leveraged longs are already "
@@ -44,7 +44,7 @@ def main() -> None:
     assert text == text.strip(), "entry must not have leading/trailing space"
     assert "  " not in text, "entry must not contain double spaces"
     # Gate: one clear call, one mechanism, one checkable invalidation.
-    assert text.startswith("ETH tomorrow: $1,380"), "entry must lead with the call"
+    assert text.startswith("ETH tomorrow (Dec 6): $1,380"), "entry must lead with the call"
     assert "liquidation" in text, "entry must name the mechanism"
     assert "Wrong if:" in text, "entry must state when the thesis is wrong"
     assert "$1,243" in text, "entry must give a concrete invalidation price"
